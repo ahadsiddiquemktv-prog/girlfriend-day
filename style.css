@@ -1,0 +1,1249 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #2B0B17 0%,
+        #5C1A35 40%,
+        #A33A63 75%,
+        #F4B6C8 100%
+    );
+
+    min-height:100vh;
+}
+
+/* Hero */
+
+.hero{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:20px;
+}
+
+/* Main Heading */
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:4rem;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+}
+
+/* Name */
+
+.hero h2{
+
+    margin-top:10px;
+
+    font-size:2rem;
+
+    font-weight:400;
+}
+
+/* Subtitle */
+
+.hero p{
+
+    margin-top:25px;
+
+    max-width:600px;
+
+    line-height:1.8;
+
+    font-size:1.05rem;
+
+    opacity:.9;
+}
+
+/* Button */
+
+.hero .btn{
+    display: inline-block;
+
+    text-decoration: none;
+
+    margin-top:45px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#8B1E4F;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.hero .btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(255,255,255,.25);
+
+}
+/* Floating Hearts */
+
+#hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:0;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    bottom:-40px;
+
+    color:rgba(255,255,255,.22);
+
+    font-size:20px;
+
+    animation:float linear forwards;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0) scale(1);
+        opacity:0;
+    }
+
+    15%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) scale(1.4);
+        opacity:0;
+    }
+
+}
+/* Keep hero above hearts */
+
+.hero{
+
+    position:relative;
+
+    z-index:2;
+
+}
+/* ---------------------- */
+/* Chapter Section */
+/* ---------------------- */
+
+.chapter{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:80px 20px;
+
+}
+
+.chapter-card{
+
+    width:min(850px,90%);
+
+    background:rgba(255,255,255,.10);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:24px;
+
+    padding:60px;
+
+    color:white;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+
+}
+
+.chapter-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 35px 70px rgba(0,0,0,.25);
+
+}
+
+.chapter-label{
+
+    display:inline-block;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    font-size:.8rem;
+
+    opacity:.7;
+
+    margin-bottom:20px;
+
+}
+
+.chapter-card h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:3rem;
+
+    margin-bottom:25px;
+
+}
+
+.chapter-card p{
+
+    font-size:1.1rem;
+
+    line-height:2;
+
+    opacity:.95;
+
+}
+/* Divider */
+
+.divider{
+
+    width:80px;
+
+    height:2px;
+
+    background:rgba(255,255,255,.7);
+
+    margin:20px 0 35px;
+
+    border-radius:20px;
+
+}
+
+.fade{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:
+        opacity .9s ease,
+        transform .9s ease;
+
+}
+
+.fade.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ===========================
+   CHAPTER II
+=========================== */
+
+.chapter-two{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+
+}
+
+.chapter-two-card{
+
+    position:relative;
+
+    width:min(1000px,90%);
+
+    padding:70px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    overflow:hidden;
+
+    box-shadow:0 25px 50px rgba(0,0,0,.25);
+
+}
+
+.chapter-two-content{
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+.chapter-two-content p{
+
+    max-width:760px;
+
+    line-height:2;
+
+}
+
+/* ===========================
+   UNO MEMORY
+=========================== */
+
+.uno-memory{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+/* ===========================
+   UNO CARD
+=========================== */
+
+.uno-card{
+
+    position:absolute;
+
+    width:110px;
+
+    height:165px;
+
+    border-radius:18px;
+
+    border:5px solid white;
+
+    overflow:hidden;
+
+    opacity:.10;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.18);
+
+}
+
+/* Colors */
+
+.red{
+    background:#d72638;
+}
+
+.yellow{
+    background:#f6c90e;
+}
+
+.blue{
+    background:#2979ff;
+}
+
+.green{
+    background:#2fb344;
+}
+
+/* White Oval */
+
+.center-oval{
+
+    position:absolute;
+
+    width:140px;
+
+    height:210px;
+
+    border:5px solid white;
+
+    border-radius:50%;
+
+    left:50%;
+
+    top:50%;
+
+    transform:
+        translate(-50%,-50%)
+        rotate(-25deg);
+
+}
+
+/* Center Number */
+
+.main-number{
+
+    position:absolute;
+
+    left:50%;
+
+    top:50%;
+
+    transform:
+        translate(-50%,-50%)
+        rotate(25deg);
+
+    color:white;
+
+    font-size:72px;
+
+    font-weight:900;
+
+    font-family:Arial, sans-serif;
+
+}
+
+/* Corners */
+
+.corner{
+
+    position:absolute;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    font-family:Arial, sans-serif;
+
+}
+
+.top{
+
+    top:10px;
+
+    left:12px;
+
+}
+
+.bottom{
+
+    bottom:10px;
+
+    right:12px;
+
+    transform:rotate(180deg);
+
+}
+
+/* Positions */
+
+.card1{
+
+    top:25px;
+    left:30px;
+    transform:rotate(-15deg);
+
+}
+
+.card2{
+
+    top:25px;
+    left:115px;
+    transform:rotate(12deg);
+
+}
+
+.card3{
+
+    bottom:30px;
+    right:125px;
+    transform:rotate(-10deg);
+
+}
+
+.card4{
+
+    bottom:30px;
+    right:40px;
+    transform:rotate(14deg);
+
+}
+
+/* ===========================
+   CHAPTER III
+=========================== */
+
+.memory-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin:40px 0;
+
+}
+
+.memory-btn{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 24px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    color:white;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+.memory-btn:hover{
+
+    background:rgba(255,255,255,.15);
+
+    transform:translateX(8px);
+
+}
+
+.arrow{
+
+    font-size:1.3rem;
+
+    transition:.35s ease;
+
+    opacity:.8;
+
+}
+
+#memory-display{
+
+    margin-top:40px;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.06);
+
+    line-height:1.9;
+
+}
+
+/* ===================================
+           CHAPTER IV
+=================================== */
+
+.letters-container{
+
+    margin-top:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:70px;
+
+    flex-wrap:wrap;
+
+}
+
+.letter{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+.letter:hover{
+
+    transform:translateY(-12px) rotate(-2deg);
+
+}
+
+.letter-title{
+
+    margin-top:20px;
+
+    font-size:1rem;
+
+    color:white;
+
+    text-align:center;
+
+    max-width:180px;
+
+    line-height:1.6;
+
+}
+
+/* ===========================
+        Envelope
+=========================== */
+
+.envelope{
+
+    position:relative;
+
+    width:180px;
+
+    height:120px;
+
+}
+
+/* Body */
+
+.envelope-back{
+
+    position:absolute;
+
+    inset:0;
+
+    background:#f7efe4;
+
+    border-radius:8px;
+
+    box-shadow:0 20px 35px rgba(0,0,0,.18);
+
+}
+
+/* Left Fold */
+
+.envelope-back::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    border-left:90px solid #ece2d7;
+
+    border-top:60px solid transparent;
+
+}
+
+/* Right Fold */
+
+.envelope-back::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:0;
+
+    bottom:0;
+
+    border-right:90px solid #e7ddd0;
+
+    border-top:60px solid transparent;
+
+}
+
+/* Flap */
+
+.envelope-flap{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:0;
+
+    height:0;
+
+    border-left:90px solid transparent;
+
+    border-right:90px solid transparent;
+
+    border-top:65px solid #e2d6c8;
+
+    transform-origin:top;
+
+    transition:.5s;
+
+}
+
+/* Wax Seal */
+
+.seal{
+
+    position:absolute;
+
+    width:28px;
+
+    height:28px;
+
+    background:#991b33;
+
+    border-radius:50%;
+
+    top:48px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+
+    z-index:5;
+
+}
+
+/* Hover Animation */
+
+.letter:hover .envelope-flap{
+
+    transform:rotateX(180deg);
+
+}
+
+.letter:hover .seal{
+
+    transform:translateX(-50%) scale(1.08);
+
+}
+
+/* Random Rotations */
+
+.letter:nth-child(1){
+
+    transform:rotate(-8deg);
+
+}
+
+.letter:nth-child(2){
+
+    transform:rotate(6deg);
+
+}
+
+.letter:nth-child(3){
+
+    transform:rotate(-5deg);
+
+}
+
+.letter:nth-child(4){
+
+    transform:rotate(9deg);
+
+}
+
+.letter:nth-child(1):hover{
+
+    transform:translateY(-12px) rotate(-8deg);
+
+}
+
+.letter:nth-child(2):hover{
+
+    transform:translateY(-12px) rotate(6deg);
+
+}
+
+.letter:nth-child(3):hover{
+
+    transform:translateY(-12px) rotate(-5deg);
+
+}
+
+.letter:nth-child(4):hover{
+
+    transform:translateY(-12px) rotate(9deg);
+
+}
+
+/* ===========================
+      LETTER POPUP
+=========================== */
+
+.letter-modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.65);
+
+    backdrop-filter:blur(8px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s;
+
+    z-index:9999;
+
+}
+
+.letter-modal.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.letter-paper{
+
+    width:min(700px,90%);
+
+    max-height:80vh;
+
+    overflow-y:auto;
+
+    background:#fffdf7;
+
+    color:#333;
+
+    padding:50px;
+
+    border-radius:18px;
+
+    box-shadow:0 30px 60px rgba(0,0,0,.3);
+
+    position:relative;
+
+    animation:paperAppear .4s ease;
+
+}
+
+@keyframes paperAppear{
+
+    from{
+
+        transform:translateY(40px) scale(.95);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0) scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+#closeLetter{
+
+    position:absolute;
+
+    right:20px;
+
+    top:20px;
+
+    width:40px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#9b1c31;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+}
+
+#letterHeading{
+
+    color:#8b1830;
+
+    margin-bottom:25px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+#letterContent{
+
+    line-height:2;
+
+    white-space:pre-line;
+
+}
+
+
+/* ===================================
+            CHAPTER V
+=================================== */
+
+#chapter5{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.future-background{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        linear-gradient(
+            rgba(35,20,40,.15),
+            rgba(35,20,40,.25)
+        ),
+        url("");
+
+    background-size:cover;
+
+    background-position: 70% center;
+
+    filter:blur(1px);
+
+    transform:scale(1.1);
+
+    animation:slowZoom 25s linear infinite alternate;
+
+    z-index:-2;
+
+}
+
+.future-section{
+
+    background:transparent;
+
+    border:none;
+
+    box-shadow:none;
+
+}
+
+.future-card{
+
+    margin-top:60px;
+
+    max-width:750px;
+
+    margin-left: 80px;
+
+    margin-right: auto;
+
+    margin-inline:auto;
+
+    padding:60px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    box-shadow:0 30px 60px rgba(0,0,0,.25);
+
+}
+
+.future-card h3{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:2rem;
+
+    margin-bottom:30px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.future-card p{
+
+    color:white;
+
+    line-height:2.1;
+
+    font-size:1.08rem;
+
+    text-align:center;
+
+}
+
+.future-ending{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    color:#ffd6e7;
+
+    font-family:'Playfair Display',serif;
+
+    font-weight:500;
+
+}
+
+@keyframes slowZoom{
+
+    from{
+
+        transform:scale(1.08);
+
+    }
+
+    to{
+
+        transform:scale(1.16);
+
+    }
+
+}
+
+/* ===================================
+            CHAPTER VI
+=================================== */
+
+.ending-card{
+
+    text-align:center;
+
+    max-width:850px;
+
+}
+
+.ending-title{
+
+    font-size:3.5rem;
+
+    margin:20px 0;
+
+    color:#ffd6e7;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.ending-name{
+
+    color:white;
+
+    margin-bottom:40px;
+
+    font-weight:300;
+
+}
+
+.ending-text{
+
+    line-height:2.2;
+
+    font-size:1.1rem;
+
+    color:white;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.ending-heart{
+
+    font-size:4rem;
+
+    margin:50px 0 30px;
+
+    animation:heartbeat 2s infinite;
+
+}
+
+.ending-sign{
+
+    color:#ffd6e7;
+
+    font-size:1.2rem;
+
+    line-height:2;
+
+}
+
+.ending-sign span{
+
+    font-size:2rem;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+#restartStory{
+
+    margin-top:50px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff7fa7;
+
+    color:white;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#restartStory:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(255,127,167,.4);
+
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .future-background{
+
+        background-size: cover;
+
+        background-repeat: no-repeat;
+
+        background-position: center;
+
+        background-color:#7b4b69;
+
+        filter: blur(1px);
+
+        transform: none;
+
+    }
+
+    .future-card{
+        width: 88%;
+
+        max-width:88%;
+
+        margin:25px 18px;
+
+        padding:30px 20px;
+
+    }
+
+}
